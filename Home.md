@@ -4,7 +4,7 @@
     <ul>
         <li>
             <p><b>Install WebStorm</b></p>
-            <a target="_blank" href="https://www.jetbrains.com/webstorm/">Link</a>
+            <a target="_tab" href="https://www.jetbrains.com/webstorm/">Link</a>
             <p>You can choose 30-free trial here or you can search for longtime solution :).</p>
         </li>
         <li>
