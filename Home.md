@@ -39,7 +39,7 @@
                 <ul>
                     <a href="https://git-scm.com/book/pl/v1/Git-na-serwerze-Generacja-pary-kluczy-SSH">Link</a>
                     <br/>`ssh-keygen`
-                    <br/>`cat ~/.ssh/id_rsa.pub
+                    <br/>`cat ~/.ssh/id_rsa.pub`
                     <br/>Copy everything from here.
                     <br/>Paste your public key to Github/top right profile icon/Settings/SSH and GPG keys/New SSH key(title is irrelevant)
                 </ul>
