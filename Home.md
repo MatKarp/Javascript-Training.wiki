@@ -39,14 +39,15 @@
                 <ul>
                     <a href="https://git-scm.com/book/pl/v1/Git-na-serwerze-Generacja-pary-kluczy-SSH">Link</a>
                     <br/>`ssh-keygen`
-                    <br/>`cat ~/.ssh/id_rsa.pub`&nbsp;&nbsp;&nbsp;&nbsp;Copy everything from here.
+                    <br/>`cat ~/.ssh/id_rsa.pub
+                    <br/>Copy everything from here.
                     <br/>Paste your public key to Github/top right profile icon/Settings/SSH and GPG keys/New SSH key(title is irrelevant)
                 </ul>
                 <li>Clone project to local folder.</li>
                 <ul>
-                    <li>Open command line in project folder.</li>
-                    <li>`git clone git@github.com:MatKarp/Javascript-Training.git`</li>
-                    <li>Now you should have cloned all the files in your local repository.</li>
+                    <br/>Open command line in project folder.
+                    <br/>`git clone git@github.com:MatKarp/Javascript-Training.git`
+                    <br/>Now you should have cloned all the files in your local repository.
                 </ul>
             </ul>
         </li>
