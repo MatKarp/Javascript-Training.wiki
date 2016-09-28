@@ -32,8 +32,8 @@
                 <li>Configure Git in command line.</li>
                 <ul>
                     <a href="https://git-scm.com/book/pl/v1/Pierwsze-kroki-Wst%C4%99pna-konfiguracja-Git">Link</a>
-                    <li>`git config --global user.name "John Doe"`</li>
-                    <li>`git config --global user.email johndoe@example.com`</li>
+                    `git config --global user.name "John Doe"`
+                    `git config --global user.email johndoe@example.com`
                 </ul>
                 <li>Generate pair of ssh keys(this is for Github repository to recognize your computer)</li>
                 <ul>
