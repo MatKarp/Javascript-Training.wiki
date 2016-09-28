@@ -41,10 +41,11 @@
                     <br/>`cat ~/.ssh/id_rsa.pub`
                     <br/>Copy everything from here.
                     <br/>Paste your public key to Github/top right profile icon/Settings/SSH and GPG keys/New SSH key(title is irrelevant)
-                <li>Clone project to local folder.</li>  
+                <li>Clone project to local folder.  
                     <br/>Open command line in project folder.
                     <br/>`git clone git@github.com:MatKarp/Javascript-Training.git`
                     <br/>Now you should have cloned all the files in your local repository.
+                </li>
             </ul>
         </li>
     </ul>
