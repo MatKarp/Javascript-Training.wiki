@@ -29,13 +29,15 @@
                 <li>Go inside folder and on empty space press right mouse button and from context menu chose "Git Bash here". You will get command line.</li>
             </ul>
             <ul>
-                <li>Configure Git in command line.</li>
+                <li>Configure Git in command line.
                 <ul>
                     <a href="https://git-scm.com/book/pl/v1/Pierwsze-kroki-Wst%C4%99pna-konfiguracja-Git">Link</a>
                     <br/>`git config --global user.name "John Doe"`
                     <br/>`git config --global user.email johndoe@example.com`
                 </ul>
+                </li>
                 <li>Generate pair of ssh keys(this is for Github repository to recognize your computer)</li>
+                    
                     <a href="https://git-scm.com/book/pl/v1/Git-na-serwerze-Generacja-pary-kluczy-SSH">Link</a>
                     <br/>`ssh-keygen`
                     <br/>`cat ~/.ssh/id_rsa.pub`
