@@ -37,10 +37,10 @@
                 </ul>
                 <li>Generate pair of ssh keys(this is for Github repository to recognize your computer)</li>
                 <ul>
-                    <li><a href="https://git-scm.com/book/pl/v1/Git-na-serwerze-Generacja-pary-kluczy-SSH">Link</a></li>
-                    <li>`ssh-keygen`</li>
-                    <li>`cat ~/.ssh/id_rsa.pub`&nbsp;&nbsp;&nbsp;&nbsp;Copy everything from here.</li>
-                    <li>Paste your public key to Github/top right profile icon/Settings/SSH and GPG keys/New SSH key(title is irrelevant)</li>
+                    <a href="https://git-scm.com/book/pl/v1/Git-na-serwerze-Generacja-pary-kluczy-SSH">Link</a>
+                    <br/>`ssh-keygen`
+                    <br/>`cat ~/.ssh/id_rsa.pub`&nbsp;&nbsp;&nbsp;&nbsp;Copy everything from here.
+                    <br/>Paste your public key to Github/top right profile icon/Settings/SSH and GPG keys/New SSH key(title is irrelevant)
                 </ul>
                 <li>Clone project to local folder.</li>
                 <ul>
