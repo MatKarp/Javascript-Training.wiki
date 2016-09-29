@@ -1,1 +1,1 @@
-# [Back to Home](https://github.com/MatKarp/Javascript-Training/wiki)
+### [Back to Home](https://github.com/MatKarp/Javascript-Training/wiki)
