@@ -1,4 +1,4 @@
-# Configurations
+# Configuration
 
 ### Sing on Github: [Link](https://github.com/)    
 * Use real name, surname and email that contains them.
