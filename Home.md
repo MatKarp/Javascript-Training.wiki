@@ -1,5 +1,5 @@
 # Javascript Training Introduction
-### Installations
+### 
 * **Install WebStorm:**
 <https://www.jetbrains.com/webstorm/>  
 You can choose 30-free trial here or you can search for longtime solution.
