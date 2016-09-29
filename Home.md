@@ -1,5 +1,5 @@
 # Javascript Training Introduction
-### [Installations](https://github.com/MatKarp/Javascript-Training/wiki/Installations)
+### [1. Installations](https://github.com/MatKarp/Javascript-Training/wiki/Installations)
 * **Install WebStorm:**
 <https://www.jetbrains.com/webstorm/>  
 You can choose 30-free trial here or you can search for longtime solution.
