@@ -1,6 +1,6 @@
 # Javascript Training Introduction
 ### [1. Installations](https://github.com/MatKarp/Javascript-Training/wiki/Installations)
-### [1. Installations](https://github.com/MatKarp/Javascript-Training/wiki/Configurations)
+### [2. Configurations](https://github.com/MatKarp/Javascript-Training/wiki/Configurations)
 
     <h3>Usefull learning links</h3>
     <ul>
