@@ -7,3 +7,7 @@
 
 ### Eloquent JavaScript: [Link](http://eloquentjavascript.net/index.html)
 * Not bad introduction to JavaScript. Further chapters are a little difficult but first five give good understanding what JavaScript is.
+
+
+***
+
